@@ -1,0 +1,138 @@
+.watch-container {
+  min-height: calc(100vh - 56px);
+  background-color: #f9f9f9;
+}
+
+.watch-content {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 24px;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.main-content {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.related-videos {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.related-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #030303;
+}
+
+.related-videos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.related-video-item {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.related-video-item:hover {
+  transform: translateY(-1px);
+}
+
+.video-not-found {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: white;
+  border-radius: 12px;
+  margin: 24px;
+}
+
+.video-not-found h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #030303;
+}
+
+.video-not-found p {
+  font-size: 16px;
+  color: #606060;
+  margin: 0;
+}
+
+@media (max-width: 1200px) {
+  .watch-content {
+    grid-template-columns: 1fr 350px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .watch-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .sidebar-content {
+    order: 2;
+  }
+  
+  .main-content {
+    order: 1;
+  }
+  
+  .related-videos-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .watch-container {
+    padding: 0;
+  }
+  
+  .watch-content {
+    padding: 16px;
+    gap: 20px;
+  }
+  
+  .main-content,
+  .related-videos {
+    border-radius: 0;
+  }
+  
+  .related-videos-list {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .watch-content {
+    padding: 0;
+    gap: 16px;
+  }
+  
+  .related-videos {
+    padding: 16px;
+  }
+  
+  .related-videos-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
