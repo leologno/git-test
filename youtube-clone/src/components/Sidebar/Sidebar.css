@@ -1,0 +1,126 @@
+.sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  height: calc(100vh - 56px);
+  background-color: white;
+  border-right: 1px solid #e5e5e5;
+  overflow-y: auto;
+  transition: width 0.2s ease;
+  z-index: 900;
+}
+
+.sidebar-expanded {
+  width: 240px;
+  padding: 12px 0;
+}
+
+.sidebar-collapsed {
+  width: 72px;
+  padding: 4px 0;
+}
+
+.sidebar-section {
+  padding: 8px 0;
+}
+
+.sidebar-section-title {
+  padding: 8px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #606060;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 10px 24px;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: #030303;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.sidebar-item:hover {
+  background-color: #f2f2f2;
+}
+
+.sidebar-item-collapsed {
+  flex-direction: column;
+  padding: 16px 12px;
+  font-size: 10px;
+  text-align: center;
+}
+
+.sidebar-collapsed .sidebar-label {
+  margin-top: 6px;
+  margin-left: 0;
+}
+
+.sidebar-label {
+  margin-left: 24px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-divider {
+  height: 1px;
+  background-color: #e5e5e5;
+  margin: 12px 0;
+}
+
+.sidebar-footer {
+  padding: 16px 24px;
+  margin-top: auto;
+}
+
+.footer-text {
+  font-size: 12px;
+  color: #909090;
+  margin: 0;
+}
+
+.sidebar-collapsed .sidebar-section-title,
+.sidebar-collapsed .sidebar-divider,
+.sidebar-collapsed .sidebar-footer {
+  display: none;
+}
+
+/* Scrollbar styling */
+.sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+@media (max-width: 768px) {
+  .sidebar-expanded {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    display: none;
+  }
+}
